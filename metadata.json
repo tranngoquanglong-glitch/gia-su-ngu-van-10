@@ -1,0 +1,8 @@
+{
+  "name": " Gia Sư Ngữ Văn 10 — Multi-Theme \u0026 ĐGNL Suite 2.0",
+  "description": "Hệ thống học tập và giảng dạy Ngữ văn 10 toàn diện với 4 bộ giao diện thương mại, luyện thi ĐGNL thông minh, AI chấm tương đối ngữ nghĩa, Rubric 4.0 và cổng giáo viên sinh đề tự động.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

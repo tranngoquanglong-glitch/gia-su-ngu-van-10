@@ -1,0 +1,26 @@
+name: van10_student
+description: Gia Sư Ngữ Văn 10 — Multi-Theme Engine, ĐGNL & Rubric 4.0 Flutter Student App
+publish_to: 'none'
+version: 2.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  shared_preferences: ^2.3.2
+  fl_chart: ^0.69.0
+  google_fonts: ^6.2.1
+  http: ^1.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/curriculum_gdpt2018.json

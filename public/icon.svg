@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#B91C1C"/>
+  <rect x="44" y="44" width="424" height="424" rx="72" fill="none" stroke="#FDE68A" stroke-width="10" stroke-dasharray="16 12"/>
+  <path d="M132 146C132 132 144 122 158 124L244 138C251 139 256 145 256 152V376C256 368 249 362 241 361L152 346C140 344 132 334 132 322V146Z" fill="#FDFBF7"/>
+  <path d="M380 146C380 132 368 122 354 124L268 138C261 139 256 145 256 152V376C256 368 263 362 271 361L360 346C372 344 380 334 380 322V146Z" fill="#FEF3C7"/>
+  <circle cx="256" cy="240" r="36" fill="#D97706"/>
+  <path d="M240 240L252 252L274 226" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="256" y="424" text-anchor="middle" fill="#FEF3C7" font-family="Georgia, serif" font-size="44" font-weight="700">VĂN THPT</text>
+</svg>

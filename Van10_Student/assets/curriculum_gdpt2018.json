@@ -1,0 +1,94 @@
+{
+  "version": "GDPT-2018",
+  "grades": {
+    "10": {
+      "label": "Khối 10",
+      "DocHieu": [
+        "Thần thoại",
+        "Sử thi",
+        "Thơ Đường luật",
+        "Thơ tự do",
+        "Truyện ngắn",
+        "Chèo / Tuồng",
+        "Văn bản thông tin"
+      ],
+      "NLVH": [
+        "Thần thoại",
+        "Sử thi",
+        "Thơ Đường luật",
+        "Thơ tự do",
+        "Truyện ngắn",
+        "Chèo / Tuồng",
+        "Văn bản thông tin"
+      ],
+      "NLXH": [
+        "Nghị luận về một vấn đề xã hội",
+        "Bài luận thuyết phục người khác từ bỏ một thói quen hay quan niệm"
+      ],
+      "DGNL": [
+        "Đọc hiểu cụm (5 câu)",
+        "Tìm lỗi sai (từ vựng / ngữ pháp)",
+        "Từ không cùng nhóm",
+        "Điền từ ngữ cảnh",
+        "Đoạn trích đơn"
+      ]
+    },
+    "11": {
+      "label": "Khối 11",
+      "DocHieu": [
+        "Truyện thơ Nôm",
+        "Thơ tượng trưng",
+        "Truyện ngắn hiện đại",
+        "Kí / Tùy bút / Tản văn",
+        "Bi kịch"
+      ],
+      "NLVH": [
+        "Truyện thơ Nôm",
+        "Thơ tượng trưng",
+        "Truyện ngắn hiện đại",
+        "Kí / Tùy bút / Tản văn",
+        "Bi kịch"
+      ],
+      "NLXH": [
+        "Nghị luận về một hiện tượng đời sống",
+        "Nghị luận về một tư tưởng, đạo lí"
+      ],
+      "DGNL": [
+        "Đọc hiểu cụm (5 câu)",
+        "Tìm lỗi sai (từ vựng / ngữ pháp)",
+        "Từ không cùng nhóm",
+        "Điền từ ngữ cảnh",
+        "Đoạn trích đơn"
+      ]
+    },
+    "12": {
+      "label": "Khối 12",
+      "DocHieu": [
+        "Truyện truyền kì",
+        "Tiểu thuyết hiện đại",
+        "Thơ hiện đại",
+        "Phóng sự / Hồi kí / Nhật kí",
+        "Hài kịch",
+        "So sánh, đánh giá hai tác phẩm"
+      ],
+      "NLVH": [
+        "Truyện truyền kì",
+        "Tiểu thuyết hiện đại",
+        "Thơ hiện đại",
+        "Phóng sự / Hồi kí / Nhật kí",
+        "Hài kịch",
+        "So sánh, đánh giá hai tác phẩm"
+      ],
+      "NLXH": [
+        "Nghị luận về một vấn đề liên quan đến tuổi trẻ (~600 chữ)"
+      ],
+      "DGNL": [
+        "Đọc hiểu cụm (5 câu)",
+        "Tìm lỗi sai (từ vựng / ngữ pháp)",
+        "Từ không cùng nhóm",
+        "Điền từ ngữ cảnh",
+        "Đoạn trích đơn"
+      ]
+    }
+  }
+}
